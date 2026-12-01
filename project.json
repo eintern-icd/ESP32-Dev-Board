@@ -5,7 +5,7 @@
     "framework": "arduino",
     "board": "esp32:esp32:esp32s2",
     "options": {
-      "CDCOnBoot": "default",
+      "CDCOnBoot": "cdc",
       "CPUFreq": "240",
       "DebugLevel": "none",
       "DFUOnBoot": "default",
@@ -29,5 +29,5 @@
     "properties": []
   },
   "createdAt": "2026-10-23T05:28:08.975Z",
-  "updatedAt": "2026-11-20T12:54:15.418Z"
+  "updatedAt": "2026-12-01T11:14:01.439Z"
 }
