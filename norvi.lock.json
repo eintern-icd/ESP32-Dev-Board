@@ -15,6 +15,16 @@
         "version": "1.15.5"
       }
     ],
-    "git": []
+    "git": [
+      {
+        "name": "src",
+        "url": "https://github.com/nkolban/ESP32_BLE_Arduino",
+        "commit": "7208af8f13e758e614aaead21be00e95c4237a50",
+        "contentSha256": "6384cea40fac78ce1f45de6613b9741be56eeff9d51622ed4042c7553cab3738",
+        "subpath": "src",
+        "scope": "shared",
+        "format": "legacy"
+      }
+    ]
   }
 }

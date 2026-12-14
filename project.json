@@ -3,22 +3,24 @@
   "name": "ESP32-Dev-Board",
   "target": {
     "framework": "arduino",
-    "board": "esp32:esp32:esp32s2",
+    "board": "esp32:esp32:esp32s3",
     "options": {
-      "CDCOnBoot": "default",
+      "CDCOnBoot": "cdc",
       "CPUFreq": "240",
       "DebugLevel": "none",
       "DFUOnBoot": "default",
       "EraseFlash": "none",
-      "FlashFreq": "40",
-      "FlashMode": "dio",
+      "EventsCore": "1",
+      "FlashMode": "qio",
       "FlashSize": "4M",
       "JTAGAdapter": "default",
+      "LoopCore": "1",
       "MSCOnBoot": "default",
-      "PartitionScheme": "min_spiffs",
+      "PartitionScheme": "default",
       "PSRAM": "disabled",
       "UploadMode": "default",
-      "UploadSpeed": "115200",
+      "UploadSpeed": "921600",
+      "USBMode": "hwcdc",
       "ZigbeeMode": "default"
     }
   },
@@ -29,5 +31,5 @@
     "properties": []
   },
   "createdAt": "2026-10-23T05:28:08.975Z",
-  "updatedAt": "2026-11-20T12:54:15.418Z"
+  "updatedAt": "2026-12-14T09:28:40.030Z"
 }
